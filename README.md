@@ -13,7 +13,7 @@
 
 ## 🚀 About Me  
 I am a **Software Engineer** with a **Master's and Bachelor's Degree** in Software Engineering.  
-I have **4+ years of experience** in:  
+I have **5+ years of experience** in:  
 - **Mobile & Web Development** using **React Native, React, Next.js**  
 - **Backend Development** with **Node.js & Express.js**  
 - **Full-Stack Development** with **JavaScript, TypeScript, Tailwind CSS, CSS**  
